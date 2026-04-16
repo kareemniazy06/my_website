@@ -1,0 +1,85 @@
+body {
+      font-family: Arial, sans-serif;
+      background-color: #676478;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #7841b6;   
+      padding: 15px;
+    }
+    header h1 {
+      text-align: center;
+    }
+    nav a {
+      margin-right: 5%;
+      margin-left: 10%;
+      text-decoration: none;
+      color: #bea2d6;              
+      font-weight: bold;
+      font-size:1.6vw;
+    }
+
+    nav a:hover {
+      color: #1ec8de;
+    }
+
+
+
+    main {
+      margin: 35px auto;
+      padding: 10px;
+      max-width: 600px;
+      background-color: #acb3cb;
+      border: 1px solid #2974e5;
+      text-align: center;
+      height: auto;
+      width: 90%;
+      border-radius: 8px;
+      text-align: center;
+}
+
+    form {
+  max-width: 500px;          
+  margin: 30px auto;         
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+form label {
+  display: block;           
+  margin-bottom: 15px;       
+  color: #333;
+  font-weight: bold;
+}
+
+form textarea {
+  resize: vertical;         
+  min-height: 80px;
+}
+
+form input[type="text"],form input[type="number"],form textarea{
+  width: 100%;               
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+form input[type="submit"],form input[type="reset"]{
+  background-color:#658b90
+}
+
+    footer{
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      height: 60px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+
